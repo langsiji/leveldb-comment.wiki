@@ -1,2 +1,2 @@
-[home](home)
-[test](test)
+* [[Home | Home]]
+* [[Test | test]]
